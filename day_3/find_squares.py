@@ -10,7 +10,6 @@ test_forest = '''#.###
 test_forest_array = [[point for point in row] for row in test_forest.split('\n')]
 
 forest_array_full = [[point for point in row] for row in forest.split('\n')]
-# Columns and rows are reversed - doesn't matter
 
 
 def check_corner(forest_array,x,y):
