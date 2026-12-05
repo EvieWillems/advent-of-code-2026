@@ -1,0 +1,1 @@
+microwave_buttons_raw = '''[*6] [1->9] [9] [3] [0->4] [oct] [bksp] [/3] [*5]'''
